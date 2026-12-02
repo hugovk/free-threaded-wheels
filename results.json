@@ -1800,13 +1800,6 @@
    "free_threaded_wheel": false
   },
   {
-   "downloads": 5850527,
-   "name": "nvidia-cutlass-dsl-libs-base",
-   "css_class": "success",
-   "icon": "\ud83e\uddf5",
-   "free_threaded_wheel": true
-  },
-  {
    "downloads": 5671905,
    "name": "pylsqpack",
    "css_class": "warning",
@@ -2036,13 +2029,6 @@
    "css_class": "warning",
    "icon": "\u2717",
    "free_threaded_wheel": false
-  },
-  {
-   "downloads": 4519500,
-   "name": "torchcodec",
-   "css_class": "success",
-   "icon": "\ud83e\uddf5",
-   "free_threaded_wheel": true
   },
   {
    "downloads": 4504205,
@@ -2519,7 +2505,21 @@
    "css_class": "success",
    "icon": "\ud83e\uddf5",
    "free_threaded_wheel": true
+  },
+  {
+   "downloads": 3068101,
+   "name": "loro",
+   "css_class": "warning",
+   "icon": "\u2717",
+   "free_threaded_wheel": false
+  },
+  {
+   "downloads": 3050598,
+   "name": "blosc2",
+   "css_class": "success",
+   "icon": "\ud83e\uddf5",
+   "free_threaded_wheel": true
   }
  ],
- "last_update": "Tuesday, 01 December 2026, 10:15:03 UTC"
+ "last_update": "Wednesday, 02 December 2026, 10:15:05 UTC"
 }
