@@ -1800,6 +1800,13 @@
    "free_threaded_wheel": false
   },
   {
+   "downloads": 5861144,
+   "name": "harfile",
+   "css_class": "success",
+   "icon": "\ud83e\uddf5",
+   "free_threaded_wheel": true
+  },
+  {
    "downloads": 5671905,
    "name": "pylsqpack",
    "css_class": "success",
@@ -2512,14 +2519,7 @@
    "css_class": "success",
    "icon": "\ud83e\uddf5",
    "free_threaded_wheel": true
-  },
-  {
-   "downloads": 3039292,
-   "name": "vl-convert-python",
-   "css_class": "warning",
-   "icon": "\u2717",
-   "free_threaded_wheel": false
   }
  ],
- "last_update": "Monday, 21 December 2026, 10:10:16 UTC"
+ "last_update": "Tuesday, 22 December 2026, 10:10:43 UTC"
 }
