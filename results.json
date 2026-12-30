@@ -2509,9 +2509,9 @@
   {
    "downloads": 3068101,
    "name": "loro",
-   "css_class": "warning",
-   "icon": "\u2717",
-   "free_threaded_wheel": false
+   "css_class": "success",
+   "icon": "\ud83e\uddf5",
+   "free_threaded_wheel": true
   },
   {
    "downloads": 3050598,
@@ -2521,5 +2521,5 @@
    "free_threaded_wheel": true
   }
  ],
- "last_update": "Tuesday, 29 December 2026, 10:09:58 UTC"
+ "last_update": "Wednesday, 30 December 2026, 10:10:00 UTC"
 }
